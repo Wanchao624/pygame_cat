@@ -1,0 +1,39 @@
+# 这是一个为 "Cat & Mouse" Pygame项目设计的 .gitignore 文件
+
+# 1. 忽略Python虚拟环境
+/cat_mouse_env/
+/venv/
+/env/
+/.venv/
+/.env/
+
+# 2. 忽略Python的缓存文件和字节码
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 3. 忽略IDE/编辑器相关的配置文件
+# 特别是 VS Code 的个人设置
+.vscode/
+# 排除掉推荐插件和共享设置文件，这些可以共享
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# 4. 忽略操作系统生成的临时文件
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# 5. 忽略常见的临时文件或日志文件
+*.log
+*.tmp
+*~
+
+# 6. 忽略打包和分发时生成的文件夹
+/build/
+/dist/
+*.egg-info/
