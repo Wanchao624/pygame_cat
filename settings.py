@@ -1,0 +1,67 @@
+TILE_SIZE = 40
+MAZE_WIDTH = 30
+MAZE_HEIGHT = 20
+SCREEN_WIDTH = MAZE_WIDTH * TILE_SIZE
+SCREEN_HEIGHT = MAZE_HEIGHT * TILE_SIZE
+
+PLAYER_BASE_SPEED = 3
+PLAYER_BUFF_TENSE = 1
+PLAYER_BUFF_LIMIT = 3
+CAT_HUNTING_SPEED = 3
+CAT_WANDERING_SPEED = 1
+CAT_FLEEING_SPEED = 4
+SPEED_BUFF_BONUS = 1
+GRAVITY_DEBUFF = -1
+
+BLACK = (0, 0, 0); WHITE = (255, 255, 255); GREY = (100, 100, 100)
+NEON_BLUE = (0, 255, 255); YELLOW = (255, 255, 0); PURPLE = (128, 0, 128)
+GREEN = (0, 255, 0); RED = (255, 0, 0); SEMI_YELLOW = (255, 255, 0, 80)
+LIGHT_ORANGE = (255, 200, 100) 
+
+LIGHT_BLUE_FREEZE = (173, 216, 230)
+DARK_GREEN_CLONE = (0, 100, 0)
+POWER_PINK = (255, 182, 193)
+GHOST_WHITE = (248, 248, 255)
+PURPLE_GRAVITY = (221, 160, 221)
+LIGHT_GREEN_PATH = (144, 238, 144)
+CYAN_SPEED = (0, 150, 255)
+GOLD_INVISIBILITY = (255, 215, 0)
+
+SEMI_TRANSPARENT_ALPHA = 128
+
+WARN_COLOR_CLOSE = (255, 0, 0)
+WARN_COLOR_MEDIUM = (255, 165, 0)
+WARN_COLOR_FAR = (255, 255, 0)
+
+GHOST_DURATION = 1500
+FREEZE_DURATION = 3500
+POWER_DURATION = 7000
+CLONE_DURATION = 8000
+INVISIBILITY_DURATION = 6000
+SPEED_BOOST_DURATION = 10000
+PATHFINDER_DURATION = 10000
+GRAVITY_DURATION = 12000
+YUMMY_DURATION_MIN = 5000
+YUMMY_DURATION_MAX = 10000
+
+CHEESE_TYPES = {
+    "SMALL":  {"color": YELLOW,       "size_inflate": -20, "score": 2, "buff": "Basic"},
+    "YUMMY":  {"color": LIGHT_ORANGE, "size_inflate": -15, "score": 5, "buff": "YUMMY"},
+    
+    "GHOST":        {"color": GHOST_WHITE,      "size_inflate": -20, "score": 3, "buff": "GHOST"},
+    "SPEED":        {"color": CYAN_SPEED,       "size_inflate": -20, "score": 3, "buff": "SPEED"},
+    "INVISIBILITY": {"color": GOLD_INVISIBILITY,"size_inflate": -20, "score": 3, "buff": "INVISIBILITY"},
+    "PATHFINDER":   {"color": LIGHT_GREEN_PATH, "size_inflate": -20, "score": 3, "buff": "PATHFINDER"},
+    "POWER":        {"color": POWER_PINK,       "size_inflate": -15, "score": 3, "buff": "POWER"},
+
+    "CLONE":    {"color": DARK_GREEN_CLONE, "size_inflate": -20, "score": 3, "buff": "CLONE"},
+    "FREEZE":   {"color": LIGHT_BLUE_FREEZE,"size_inflate": -20, "score": 3, "buff": "FREEZE"},
+    "GRAVITY":  {"color": PURPLE_GRAVITY,   "size_inflate": -20, "score": 3, "buff": "GRAVITY"},
+}
+
+MOUSE_HOLE_COLOR = (80, 80, 80)
+PORTAL_IN_COLOR = (255, 105, 180)
+PORTAL_OUT_COLOR = (180, 105, 255)
+PLAYER_COLOR_BUFF = (230, 240, 255) 
+GHOST_OVERLAY_ALPHA = 40 
+DOOR_OPEN_ALPHA = 50
